@@ -10,7 +10,7 @@ Current focus: computational modeling applied to systems with structural ineffic
 
 ## Research and Reading
 
-**[Next Stop, Maybe: Online Stop-Skipping for City Buses](https://github.com/FatemahM/online-stop-skipping-bus-route)** 
+**[Next Stop, Maybe: Online Stop-Skipping for City Buses](https://github.com/fatemah-m/online-stop-skipping-bus-route)** 
 - Designed and tested rules that let a bus skip stops based on where its riders are actually going (UCLA Math 199 directed research under Dr. Casey Johnson, independently undertaken)
 - Two algorithms: a timetable built from historical ridership counts, and an online rule that adds stops one at a time from live trip requests, with a cap or a cost that protects riders who get passed over
 - Methods: online algorithms, inventory theory (economic order quantity, power-of-two policies), Poisson demand models, discrete-event simulation in Python
