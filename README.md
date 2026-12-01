@@ -17,9 +17,15 @@ Current focus: computational modeling applied to systems with structural ineffic
 - Compared five policies across 82 simulated conditions, scoring each on rider time, fairness, and operator cost, and derived a closed-form test for when skipping a stop can pay at all
 - Finding: skipping pays only on busy routes where most riders travel far; elsewhere, stopping on request is hard to beat
 
+**Transit Station Placement and Rider Behavior** `upcoming, Winter 2027, under Dr. Casey Johnson`
+- Follow-up to Next Stop, Maybe, where stopping on request proved hard to beat (UCLA directed research under Dr. Casey Johnson)
+- Question: where should transit stations be placed, and which lines should meet at them, so that people's behavior changes accordingly?
+- Approach: a whole network instead of one bus route, with riders who respond to the service they are offered
+- Motivating example: Sepulveda and Exposition in West Los Angeles, where the E Line and several bus lines meet
+
 **[E. coli Detection via DIY LAMP on a Chip](https://github.com/fatemah-m/LAMP-Fluid-Dynamics-Code)**
 - Won third-place at the UCLA In-Transcription Annual Biohackathon
-- Built an open-source, low-cost microfluidic chip for pathogen detection in water
+- Built an open-source, low-cost microfluidic chip for pathogen detection in water in team of 4
 - Target: developing regions where lab-grade PCR is inaccessible
 - Methods: LAMP amplification, soft photolithography, colorimetric ML readout
 - Goal: hackathon submission + journal publication
