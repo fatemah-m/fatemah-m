@@ -11,14 +11,14 @@ Current focus: computational modeling applied to systems with structural ineffic
 ## Research and Reading
 
 **[Next Stop, Maybe: Online Stop-Skipping for City Buses](https://github.com/fatemah-m/online-stop-skipping-bus-route)** 
-- Designed and tested rules that let a bus skip stops based on where its riders are actually going (UCLA Math 199 directed research under Dr. Casey Johnson, independently undertaken).
+- Designed and tested rules that let a bus skip stops based on where its riders are actually going (UCLA Math 199 directed research under Dr. Casey Johnson).
 - Two algorithms: a timetable built from historical ridership counts, and an online rule that adds stops one at a time from live trip requests, with a cap or a cost that protects riders who get passed over.
 - Methods: online algorithms, inventory theory (economic order quantity, power-of-two policies), Poisson demand models, discrete-event simulation in Python.
 - Compared five policies across 82 simulated conditions, scoring each on rider time, fairness, and operator cost, and derived a closed-form test for when skipping a stop can pay at all.
 - Finding: skipping pays only on busy routes where most riders travel far; elsewhere, stopping on request is hard to beat.
 
 **Transit Station Placement and Rider Behavior** `upcoming, Winter 2027, under Dr. Casey Johnson`
-- Follow-up to Next Stop, Maybe, where stopping on request proved hard to beat.
+- Follow-up to Next Stop, Maybe, since stopping on request proved hard to beat.
 - Question: where should transit stations be placed, and which lines should meet at them, so that people's behavior changes accordingly?.
 - Approach: a whole network instead of one bus route, with riders who respond to the service they are offered.
 - Motivating example: Sepulveda and Exposition in West Los Angeles, where the E Line and several bus lines meet.
@@ -62,22 +62,14 @@ Current focus: computational modeling applied to systems with structural ineffic
 
 ## Teaching
 
-**Learning Assistant, UCLA Mathematics** `Spring 2026`
-MATH 11, the proof-transition course, with Prof. William Conley. Lead small-group sections where students write and edit their proofs.
+- **Learning Assistant, UCLA Mathematics** `Spring 2026`: MATH 11, the proof-transition course, with Prof. William Conley. Lead small-group sections where students write and edit their proofs.
+  - Authored a 50-page mixed-methods review of the Learning Assistant program's curriculum, drawing on focus groups, surveys, instructor interviews, and assignment-level analysis; wrote assignment-by-assignment critique. Commended for report and offered a higher position to operationalize the recommendations.
+- **Lead Instructor, UCLA Olga Radko Math Circle** `Jun – Dec 2026`: Promoted from instructor to lead. Taught problem-solving classes for elementary students and mentored newer instructors.
+- **Algebra Reading Group, UCLA**: Presented 3 of 9 sessions: counting formulas and orbit-stabilizer; Cayley's theorem, the class equation and p-groups; applications of the Sylow theorems.
+- **Tutoring**: Geometry through calculus and statistics, middle school through college.
+- **Seminar Proposal, UCLA Undergraduate Student Initiated Education** `2026`: Designed "Building Optimized Systems: Logic, Design, and Repair in a World of Catastrophic Thinking," a ten-week seminar for students of any quantitative background, in three modules: transit and flow (Braess's paradox, bottlenecks, Kingman's formula), malaria and social spirals (the Ross–Macdonald model, Goodhart's law), and social systems (the Shannon–Hartley theorem, game theory). Weekly assignments build toward a final project redesigning one real-world rule or procedure. Faculty mentor: Prof. William Conley.
 
-**Lead Instructor, UCLA Olga Radko Math Circle** `Jun – Dec 2026`
-Promoted from instructor to lead. Taught problem-solving classes for elementary students and mentored newer instructors.
-
-**Algebra Reading Group, UCLA**
-Presented 3 of 9 sessions: counting formulas and orbit-stabilizer; Cayley's theorem, the class equation and p-groups; applications of the Sylow theorems.
-
-**Guest Lectures and Speaking**
-- CSUN (supply chain dept), CSU Fullerton, UCLA, several masjids across CA, MI, IL: resume workshops.
-- TEDxPurdueU speaker, February 2024
-- California State Championships (7th place in state), Original Advocacy: 10 minutes of original oration
-
-**Tutoring**
-Geometry through calculus and statistics, middle school through college.
+**Teaching feedback**: [letters and comments from colleagues, students, and families](https://github.com/fatemah-m/teaching-feedback)
 
 ---
 
@@ -90,7 +82,7 @@ Fully remote career services firm: three departments, 30 employees at peak. Move
 - Built revenue-forecast dashboards with confidence intervals and seasonality for hiring and cash-flow planning.
 - Owned P&L reporting and department-level cost allocation.
 - Drove double-digit year-over-year revenue growth for multiple consecutive years by aligning pricing, sales capacity and marketing spend with financials.
-- Raised total spend per client from $550 to $950 through cross-selling, product training, price increases and customer-service retraining.
+- Tripled spend per client from 2018 to 2023 through cross-selling, product training, price increases, and customer-service retraining.
 - Cut payroll expense 79% through the franchise rollout while raising employees' and franchisees' take-home pay.
 
 *Automation*
@@ -103,7 +95,7 @@ Fully remote career services firm: three departments, 30 employees at peak. Move
 - Wrote teacher's guides so managers could run training on their own.
 - Digitized trainer-led sales training, lifting call conversion from about 7% to a peak of 40%, later steady at about 35%, and supporting a tripling of the sales team within two months.
 - Cut refunds from 8% to 0.3% by rebuilding call training for sales and service delivery around follow-up and customer success.
-- Hired mainly women in difficult circumstances, including single mothers and military spouses who relocate every year.
+- Hired largely from minorities experiencing circumstances hindering financial equity, mainly women, including single mothers and rural residents.
 - Zero layoffs and zero turnover in 2020.
 
 *Growth and marketing*
@@ -112,7 +104,8 @@ Fully remote career services firm: three departments, 30 employees at peak. Move
 - Grew organic web traffic to 40,000 visits a month with a weekly blog and an omnichannel editorial calendar.
 
 *Service* `Continued to date`
-- Pro bono career coaching for residents of three shelter, where getting to work is one of the most common barriers: **this informed my two most recent research projects, Next Stop Maybe, and Transit Station Placement** and is the primary reason I came back to school.
+- CSUN (supply chain dept), CSU Fullerton, UCLA, several masjids and professional associations across CA, MI, IL: resume workshops.
+- Pro bono career coaching for residents of three shelter, where getting to work is one of the most common barriers: **this informed my two most recent research projects, Next Stop Maybe, and Transit Station Placement** and is the primary reason I came back to school. More at [TedxPurdueU](https://www.youtube.com/watch?v=3Wla8M7gOiE).
 
 ---
 
@@ -126,17 +119,13 @@ Fully remote career services firm: three departments, 30 employees at peak. Move
 
 ---
 
-## Skills
-
-`Python` `R` `C++` `Java` `LaTeX` `LLM Integration` `Data Modeling` `Algorithm Analysis`
-
----
-
 ## Other
 
-- Undergraduate Mathematics Students Association, student participant
-- ACM AI, student participant
-- Languages: Hindi and Urdu (fluent, and sometimes I write [poetry)(https://www.instagram.com/p/Dga0ZAOhcJg/), Spanish and Malayalam (conversational), Arabic (fus7a, nine years of study, very rusty)
+- **Skills**: `Python` `R` `C++` `Java` `LaTeX` `LLM Integration` `Data Modeling` `Algorithm Analysis`
+- Undergraduate Mathematics Students Association, student participant.
+- ACM AI, student participant.
+- California State Championships (7th place in state), Original Advocacy: 10 minutes of original oration
+- Languages: Hindi and Urdu (fluent, and sometimes I write [poetry](https://www.instagram.com/p/Dga0ZAOhcJg/), Spanish and Malayalam (conversational), Arabic (fus7a, nine years of study, very rusty).
 - Sewing, photos of recently undertaken projects [here](https://github.com/fatemah-m/sewing/blob/main/README.md)
 
 ---
