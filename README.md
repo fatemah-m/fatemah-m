@@ -1,6 +1,6 @@
 # Fatemah Mirza
 
-**B.S. Applied Mathematics, UCLA** | GPA 3.55 | expected June 2027
+**B.S. Applied Mathematics, UCLA** | Specialization in Computing | GPA 3.55 | expected June 2027
 
 Non-traditional student. Founder turned researcher. I care about whether models work outside of controlled environments.
 
