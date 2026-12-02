@@ -125,9 +125,9 @@ Fully remote career services firm: three departments, 30 employees at peak. Move
 - **Skills**: `Python` `R` `C++` `Java` `LaTeX` `LLM Integration` `Data Modeling` `Algorithm Analysis`
 - Undergraduate Mathematics Students Association, student participant.
 - ACM AI, student participant.
-- California State Championships (7th place in state), Original Advocacy: 10 minutes of original oration
-- Languages: Hindi and Urdu (fluent, and sometimes I write [poetry](https://www.instagram.com/p/Dga0ZAOhcJg/)), Spanish and Malayalam (conversational), Arabic (fus7a, nine years of study, very rusty).
-- Sewing, photos of recently undertaken projects [here](https://github.com/fatemah-m/sewing/blob/main/README.md)
+- California State Championships (7th place in state), Original Advocacy: 10 minutes of original oration.
+- Languages: Hindi and Urdu (fluent, and sometimes I write [poetry](https://www.instagram.com/p/Dga0ZAOhcJg/)), Spanish and Malayalam (conversational), Arabic (fus7a, nine years of study, rusty).
+- Sewing, photos of recently undertaken projects [here](https://github.com/fatemah-m/sewing/blob/main/README.md).
 
 ---
 
