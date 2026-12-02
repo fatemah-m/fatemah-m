@@ -76,6 +76,7 @@ Current focus: computational modeling applied to systems with structural ineffic
 ## Professional Experience
 
 **Founder and Director, CareerTuners** `Oct 2010 – Oct 2026`
+
 Fully remote career services firm: three departments, 30 employees at peak. Moved to a franchise model in 2025 to focus on mathematics research.
 
 *Finance and operations*
@@ -125,11 +126,13 @@ Fully remote career services firm: three departments, 30 employees at peak. Move
 - Undergraduate Mathematics Students Association, student participant.
 - ACM AI, student participant.
 - California State Championships (7th place in state), Original Advocacy: 10 minutes of original oration
-- Languages: Hindi and Urdu (fluent, and sometimes I write [poetry](https://www.instagram.com/p/Dga0ZAOhcJg/), Spanish and Malayalam (conversational), Arabic (fus7a, nine years of study, very rusty).
+- Languages: Hindi and Urdu (fluent, and sometimes I write [poetry](https://www.instagram.com/p/Dga0ZAOhcJg/)), Spanish and Malayalam (conversational), Arabic (fus7a, nine years of study, very rusty).
 - Sewing, photos of recently undertaken projects [here](https://github.com/fatemah-m/sewing/blob/main/README.md)
 
 ---
 
-*Always happy to talk about transit, optimization, or teaching proofs: fatemah@g.ucla.edu
-Currently seeking summer 2027 research before graduate school. 
-Long term: research on public systems, and teaching mathematics to students who arrive late and by indirect routes, like I did.*
+*Always happy to talk about transit, optimization, or teaching proofs: fatemah@g.ucla.edu*
+
+*Currently seeking summer 2027 research before graduate school.*
+
+*Long term: research on public systems, and teaching mathematics to students who arrive late and by indirect routes, like I did.*
