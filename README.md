@@ -23,37 +23,42 @@ Current focus: computational modeling applied to systems with structural ineffic
    - **Methods (planned):** a network model of a whole transit system instead of one bus route, with riders who respond to the service they are offered.
    - **Motivating example:** Sepulveda and Exposition in West Los Angeles, where the E Line and several bus lines meet.
 
-3. **[E. coli Detection via DIY LAMP on a Chip](https://github.com/fatemah-m/LAMP-Fluid-Dynamics-Code)** · Spring 2026 · `Biohackathon, 3rd place`
+3. **Gold Stars at Math Camp** · Winter 2027 · `Directed research, UCLA Stats 199, Professor Robert Gould`
+   - Does a participation package, in which children present their own solutions at the board and earn gold certificates for mathematical excellence and silver for good conduct, raise voluntary participation and problem-solving, and does it work differently for girls and boys? Setting: a free math club I'm starting this winter for children in grades 2–4.
+   - **Methods (planned):** a staggered-start (stepped-wedge) design across two groups of up to 10, with a coin flip deciding which group gets the package three weeks first; weekly participation tallies from a written definition, rubric-scored problem sets in weeks 1, 6 and 10, and a picture-scale attitude survey; a Poisson mixed model (negative binomial if overdispersed) that separates the package's effect from week-to-week change; UCLA IRB review with parental permission and child assent.
+   - **Motivation:** when I introduced the package in my Olga Radko Math Circle classes in Fall 2026, students who hadn't been participating began to. The research cuts both ways: inquiry-based college math courses closed a gender gap in confidence (Laursen et al., 2014), but tangible rewards can undermine children's motivation (Lepper et al., 1973; Deci et al., 1999).
+
+4. **[E. coli Detection via DIY LAMP on a Chip](https://github.com/fatemah-m/LAMP-Fluid-Dynamics-Code)** · Spring 2026 · `Biohackathon, 3rd place`
    - Built an open-source, low-cost microfluidic chip for detecting E. coli in water, in a team of 4, for developing regions where lab-grade PCR is inaccessible; third place at the UCLA In-Transcription Annual Biohackathon.
    - **Role:** project management, CFD analysis, supply chain and commercialization analysis, paper writing, presentation design, presentation script writing and speaking coaching.
    - **Methods:** loop-mediated isothermal amplification (LAMP), laser-cut PMMA chip fabrication, smartphone colorimetric readout with RGB image analysis, and fluid dynamics (analytic Poiseuille flow and numerical CFD) comparing straight and serpentine channels.
    - **Findings:** a colorimetric result within 30 minutes at 65 °C, at under $6 per test against $8 to $50 for commercial tests; CFD favored a serpentine mixing channel despite a 35% higher pressure drop.
    - **Paper:** C. Victorio, S. Qian, **F. Mirza**, N. Patterson, and K. Truong, "A Low-Cost, Open-Source Microfluidic Platform for Point-of-Care Detection of *Escherichia coli* in Water Using Loop-Mediated Isothermal Amplification," manuscript, April 2026; journal submission planned. [PDF](https://github.com/fatemah-m/LAMP-Fluid-Dynamics-Code/blob/main/Paper%20Submission.pdf) · [Poster](https://github.com/fatemah-m/LAMP-Fluid-Dynamics-Code/blob/main/Poster%20Print.pdf)
 
-4. **Tumor Proximity and Metastasis Risk** · In progress · `Independent research`
+5. **Tumor Proximity and Metastasis Risk** · In progress · `Independent research`
    - ML-based tumor segmentation on MRI data combined with fluid dynamics modeling to generate metastasis probability maps; initial focus: breast cancer.
    - **Methods:** machine-learning segmentation of MRI scans; Navier–Stokes (fluid flow) and Starling (capillary filtration) equations.
    - **Goal:** help clinicians identify Stage 1 tumors with elevated escalation risk.
 
-5. **[Polyculture Garden Resilience Under Drought](https://github.com/fatemah-m/drought-stricken-plants)** · Winter 2026 · `Team research project, MATH 142`
+6. **[Polyculture Garden Resilience Under Drought](https://github.com/fatemah-m/drought-stricken-plants)** · Winter 2026 · `Team research project, MATH 142`
    - Led a five-person team modeling whether a monoculture or a polyculture garden better survives drought, run on three rainfall scenarios from Los Angeles historical data (2020–2024).
    - **Methods:** coupled ODE system with logistic growth and Lotka–Volterra competition, Michaelis–Menten water stress, a seasonally forced aphid predation cycle, and a cumulative-density success metric.
    - **Findings:** polyculture beat monoculture in all three scenarios, by a modest margin since invasive Bermuda grass dominates regardless; the helper species (lavender) mattered most under drought, and April pest control and planting density are the most actionable levers.
    - **Paper:** C. Wang, D. McGrath, I. Bahl, **F. Mirza**, and R. Fernandez, "Optimizing The Home Depot Budgets of Lazy Suburban Homeowners," MATH 142 project report, March 2026. [PDF](https://github.com/fatemah-m/drought-stricken-plants/blob/main/Paper%20Submission.pdf)
 
-6. **Reinforcement Learning Reading Group, Prof. Yuhua Zhu (UCLA Statistics)** · Winter 2026–present · `Graduate reading group`
+7. **Reinforcement Learning Reading Group, Prof. Yuhua Zhu (UCLA Statistics)** · Winter 2026–present · `Graduate reading group`
    - Reading group on stochastic control, mean-field RL, world models, optimization, and network theory ([notes](https://github.com/fatemah-m/directed-reading): logic, statistics, decision theory, ML).
    - **Methods:** fast-slow Markov decision processes, frozen-state value iteration and its contraction rate, regret analysis.
    - **Contribution:** proposed a continuous-time (Hamilton–Jacobi–Bellman) extension of the frozen-state method.
    - **Talk:** Wang & Jiang, "Faster Reinforcement Learning by Freezing Slow States," [arXiv:2301.00922](https://arxiv.org/abs/2301.00922) (v4, 2025); presented May 2026. [Slides](https://github.com/fatemah-m/directed-reading/blob/main/Faster_Reinforcement_Learning_by_Freezing_Slow_States.pdf)
 
-7. **AI-Driven Interview Coaching Platform** · 2023 · `Undergraduate research, 2 conference talks` · photo to left
+8. **AI-Driven Interview Coaching Platform** · 2023 · `Undergraduate research, 2 conference talks` · photo to left
    - Authored paper on universally accessible career coaching via RAG-based AI for Pakistan's technical freelancers; faculty mentor Michael Salviani (Irvine Valley College). Won 2 TCVN pitch competitions.
    - **Methods:** literature review; surveys of freelancers, analyzed quantitatively and qualitatively; retrieval-augmented generation (RAG) and natural language processing for feedback on interview answers.
    - **Findings:** about 69% of freelancers surveyed were open to AI-based coaching, and data privacy was their top concern (38%); coaches ranked personalized feedback as the part of coaching an AI tool must keep.
    - **Talks:** **F. Mirza**  "AI-Driven Interview Coaching Platform: Enhancing Global Freelancing Opportunities for Pakistan's Technical Workforce," oral presentations at the Southern California Conferences for Undergraduate Research (SCCUR), CSU Fullerton, November 18, 2023, and the National Conference on Undergraduate Research (NCUR), Long Beach, 2024. [Abstract](https://airtable.com/appJNFWOkOHEz40pf/shrVxKf1FkPCSf4Yq/tblaSwwd86X9992a1/viwq0rN7ZGYBHDKux/recEOhW3vLXfGwj26)
 
-8. **[Hurricane Simulation Dashboard](https://github.com/myceey69/HurricaneSimulationDashboard)** · March 2026 · `Gemini Hackathon at UCLA, 14 hours`
+9. **[Hurricane Simulation Dashboard](https://github.com/myceey69/HurricaneSimulationDashboard)** · March 2026 · `Gemini Hackathon at UCLA, 14 hours`
    - Real-time disaster-response dashboard that pools agency resources, flags terrain where standard equipment is likely to fail, and designs terrain-specific rescue robots.
    - **Methods:** multimodal LLM analysis of terrain and weather data (Google Gemini), generated images and video simulations of the rescue robots (Gemini, Veo 3.1), interactive mapping (Leaflet, OpenStreetMap).
    - **Role:** project management, UI design, wireframing, end-user analysis, submission writing, video script development and delivery.
