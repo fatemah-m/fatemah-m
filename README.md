@@ -29,8 +29,6 @@ Current focus: computational modeling applied to systems with structural ineffic
 4. **[E. coli Detection via DIY LAMP on a Chip](https://github.com/fatemah-m/LAMP-Fluid-Dynamics-Code)** · Spring 2026 · `Biohackathon, 3rd place`
    - Built an open-source, low-cost microfluidic chip for detecting E. coli in water, in a team of 4, for developing regions where lab-grade PCR is inaccessible; third place at the UCLA In-Transcription Annual Biohackathon.
    - **Role:** project management, CFD analysis, supply chain and commercialization analysis, paper writing, presentation design, presentation script writing and speaking coaching.
-   - **Methods:** loop-mediated isothermal amplification (LAMP), laser-cut PMMA chip fabrication, smartphone colorimetric readout with RGB image analysis, and fluid dynamics (analytic Poiseuille flow and numerical CFD) comparing straight and serpentine channels.
-   - **Findings:** a colorimetric result within 30 minutes at 65 °C, at under $6 per test against $8 to $50 for commercial tests; CFD favored a serpentine mixing channel despite a 35% higher pressure drop.
    - **Paper:** C. Victorio, S. Qian, **F. Mirza**, N. Patterson, and K. Truong, "A Low-Cost, Open-Source Microfluidic Platform for Point-of-Care Detection of *Escherichia coli* in Water Using Loop-Mediated Isothermal Amplification," manuscript, April 2026; journal submission planned. [PDF](https://github.com/fatemah-m/LAMP-Fluid-Dynamics-Code/blob/main/Paper%20Submission.pdf) · [Poster](https://github.com/fatemah-m/LAMP-Fluid-Dynamics-Code/blob/main/Poster%20Print.pdf)
 
 5. **[Polyculture Garden Resilience Under Drought](https://github.com/fatemah-m/drought-stricken-plants)** · Winter 2026 · `Team research project, MATH 142`
@@ -70,7 +68,8 @@ Current focus: computational modeling applied to systems with structural ineffic
   - Authored a 50-page mixed-methods review of the Learning Assistant program's curriculum, drawing on focus groups, surveys, instructor interviews, and assignment-level analysis; wrote assignment-by-assignment critique. Commended for report and offered a higher position to operationalize the recommendations.
 - **Lead Instructor, UCLA Olga Radko Math Circle, Professor Oleg Gleizer** `Jun – Dec 2026`: Promoted from instructor to lead. Taught problem-solving classes for elementary students and mentored newer instructors.
 - **Presenter, Algebra Reading Group, UCLA** `Summer 2026`: Presented 3 of 9 sessions: counting formulas and orbit-stabilizer; Cayley's theorem, the class equation and p-groups; applications of the Sylow theorems.
-- **Seminar Proposal, UCLA Undergraduate Student Initiated Education, Professor William Conley** `2026`: Designed "Building Optimized Systems: Logic, Design, and Repair in a World of Catastrophic Thinking," a ten-week seminar for students of any quantitative background, in three modules: transit and flow (Braess's paradox, bottlenecks, Kingman's formula), malaria and social spirals (the Ross–Macdonald model, Goodhart's law), and social systems (the Shannon–Hartley theorem, game theory). Weekly assignments build toward a final project redesigning one real-world rule or procedure.
+- **Seminar Proposal, UCLA Undergraduate Student Initiated Education, Professor William Conley** `2026`: Designed "Building Optimized Systems: Logic, Design, and Repair in a World of Catastrophic Thinking," a ten-week seminar.
+  - Modules: transit and flow (Braess's paradox, bottlenecks, Kingman's formula), malaria and social spirals (the Ross–Macdonald model, Goodhart's law), and social systems (the Shannon–Hartley theorem, game theory).
 
 **Teaching feedback**: [letters and comments from colleagues, students, and families](https://github.com/fatemah-m/teaching-feedback)
 
