@@ -56,7 +56,7 @@ Current focus: computational modeling applied to systems with structural ineffic
 
 - **Pure Mathematics**: Real Analysis (Honors), Linear Algebra (Honors)
 - **Applied Mathematics**: Ordinary Differential Equations, Mathematical Modeling, Mathematical Statistics
-- **Computational Sciences**: Applied Numerical Methods, Optimization, Discrete Structures, Algorithm Design and Analysis, Advanced Programming
+- **Computational Sciences**: Applied Numerical Methods, Optimization, Discrete Structures, Algorithm Design and Analysis, C++, Java, Python, R
 - **Engineering**: Mechanics, Oscillations and Waves, Environmental Engineering, Fluid Mechanics
 - **Applied Sciences**: Cognitive Science, Evolutionary Psychology, Chemistry, Chemical Oceanography, Climatology, Life Sciences, Evolutionary Biology
 
