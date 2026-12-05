@@ -65,7 +65,8 @@ Current focus: computational modeling applied to systems with structural ineffic
 ## Teaching
 
 - **Learning Assistant, UCLA Math 11, Intro to Proof-writing, Professor William Conley** `Spring 2026`: Led small-group sections where students write and edit their proofs.
-  - Authored a 50-page mixed-methods review of the Learning Assistant program's curriculum, drawing on focus groups, surveys, instructor interviews, and assignment-level analysis; wrote assignment-by-assignment critique. Commended for report and offered a higher position to operationalize the recommendations.
+  - Authored a 50-page mixed-methods review of the curriculum.
+  - Commended for report and offered a higher position to operationalize the recommendations.
 - **Lead Instructor, UCLA Olga Radko Math Circle, Professor Oleg Gleizer** `Jun – Dec 2026`: Promoted from instructor to lead. Taught problem-solving classes for elementary students and mentored newer instructors.
 - **Presenter, Algebra Reading Group, UCLA** `Summer 2026`: Presented 3 of 9 sessions: counting formulas and orbit-stabilizer; Cayley's theorem, the class equation and p-groups; applications of the Sylow theorems.
 - **Seminar Proposal, UCLA Undergraduate Student Initiated Education, Professor William Conley** `2026`: Designed "Building Optimized Systems: Logic, Design, and Repair in a World of Catastrophic Thinking," a ten-week seminar.
